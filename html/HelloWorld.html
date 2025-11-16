@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Hello World</title>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            background: #f6f8fa;
+        }
+        .card {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+            text-align: center;
+            max-width: 480px;
+            width: 100%;
+        }
+        button {
+            margin-top: 1rem;
+            padding: 0.5rem 1rem;
+            border: 0;
+            border-radius: 6px;
+            background: #0366d6;
+            color: #fff;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <main class="card" role="main" aria-labelledby="title">
+        <h1 id="title">Hello, World!</h1>
+        <p>This is a simple Hello World HTML page.</p>
+        <button id="sayHello">Say Hello</button>
+    </main>
+
+    <script>
+        document.getElementById('sayHello').addEventListener('click', function () {
+            alert('Hello, World!');
+        });
+    </script>
+</body>
+</html></main>
